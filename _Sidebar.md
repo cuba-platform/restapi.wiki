@@ -1,3 +1,4 @@
+* [Home](https://github.com/cuba-platform/restapi/wiki)
 * [Predefined JPQL Queries Configuration](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration)
 * [Services Configuration](https://github.com/cuba-platform/restapi/wiki/Services-Configuration)
 * [Data Model Versioning](https://github.com/cuba-platform/restapi/wiki/Data-Model-Versioning)
