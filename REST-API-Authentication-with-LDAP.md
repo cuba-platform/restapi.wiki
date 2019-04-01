@@ -1,13 +1,13 @@
 LDAP Authentication for REST can be enabled using the following properties:
 
-* cuba.rest.ldap.enabled - whether LDAP authentication is enabled or not.
-* cuba.rest.ldap.urls – LDAP server URL.
-* cuba.rest.ldap.base – base DN for user search.
-* cuba.rest.ldap.user – the distinguished name of a system user which has the right to read the information from the directory.
-* cuba.rest.ldap.password – the password for the system user defined in the cuba.web.ldap.user property.
-* cuba.rest.ldap.userLoginField - the name of an LDAP user attribute that is used for matching the login name. sAMAccountName by default (suitable for Active Directory).
+* `cuba.rest.ldap.enabled` - whether LDAP authentication is enabled or not.
+* `cuba.rest.ldap.urls` – LDAP server URL.
+* `cuba.rest.ldap.base` – base DN for user search.
+* `cuba.rest.ldap.user` – the distinguished name of a system user which has the right to read the information from the directory.
+* `cuba.rest.ldap.password` – the password for the system user defined in the cuba.web.ldap.user property.
+* `cuba.rest.ldap.userLoginField` - the name of an LDAP user attribute that is used for matching the login name. sAMAccountName by default (suitable for Active Directory).
 
-Example of local.app.properties file:
+Example of [local.app.properties](https://doc.cuba-platform.com/manual-7.0/app_properties_files.html) file:
 
 ```
 cuba.rest.ldap.enabled = true
@@ -36,3 +36,5 @@ Also, standard authentication with login and password can be disabled:
 ```
 cuba.rest.standardAuthenticationEnabled = false
 ```
+
+[**Next: Custom Authentication**](https://github.com/cuba-platform/restapi/wiki/Custom-Authentication)
