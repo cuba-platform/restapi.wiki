@@ -27,3 +27,4 @@
     * [Getting Localized Messages](https://github.com/cuba-platform/restapi/wiki/Getting-Localized-Messages)
     * [Data Model Versioning Example](https://github.com/cuba-platform/restapi/wiki/Data-Model-Versioning-Example)
     * [Using Entities Search Filter](https://github.com/cuba-platform/restapi/wiki/Using-Entities-Search-Filter)
+* [Application Properties](https://github.com/cuba-platform/restapi/wiki/Application-Properties)
