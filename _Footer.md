@@ -1,1 +1,1 @@
-[Next: Predefined JPQL Queries Configuration](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration)
+[Next: Services Configuration](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration)
