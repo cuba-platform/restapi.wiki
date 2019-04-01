@@ -43,3 +43,5 @@ http://localhost:8080/app/rest/v2/queries/sales$Order/all/count
 The `query` element can have the cacheable attribute that enables [caching](https://doc.cuba-platform.com/manual-latest/entity_cache.html) of the query.
 
 A query can contain predefined parameters that take the values of the current user id and login: `session$userId` and `session$userLogin`. You don’t have to declare them in the `params` element (see the example above).
+
+[**Next: Services Configuration**](https://github.com/cuba-platform/restapi/wiki/Services-Configuration)
