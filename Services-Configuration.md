@@ -29,7 +29,7 @@ Method parameter types can be omitted if the service doesn’t contain an overlo
 
 An example of how to configure and invoke a service can be found in the [Service Method Invocation (GET)](https://github.com/cuba-platform/restapi/wiki/Service-Method-Invocation-(GET)) chapter.
 
-If some service method needs to be invoked without authentication even when the anonymous access to the REST API is disabled, then this method may be marked with the `anonymousAllowed="true"` attribute in the services configuration file:
+If some service method needs to be invoked without authentication even when the [anonymous access](https://github.com/cuba-platform/restapi/wiki/Anonymous-Access) to the REST API is disabled, then this method may be marked with the `anonymousAllowed="true"` attribute in the services configuration file:
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
