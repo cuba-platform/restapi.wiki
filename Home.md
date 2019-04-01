@@ -13,3 +13,5 @@ REST API uses the OAuth2 protocol for authentication and supports anonymous acce
 **The detailed documentation of the API endpoints:** [http://files.cuba-platform.com/swagger/7.0](http://files.cuba-platform.com/swagger/7.0/).
 
 The [Using REST API](https://github.com/cuba-platform/restapi/wiki/Using-REST-API) cookbook section contains a lot of examples demonstrating REST API features in action. Below we provide a formal description of some features and configuration options.
+
+[## Next: Predefined JPQL Queries Configuration](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration)
