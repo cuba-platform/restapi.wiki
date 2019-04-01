@@ -69,3 +69,5 @@ See also the following application properties related to tokens:
 * [cuba.rest.client.tokenExpirationTimeSec](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclienttokenexpirationtimesec)
 * [cuba.rest.client.refreshTokenExpirationTimeSec](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientrefreshtokenexpirationtimesec)
 * [cuba.rest.client.authorizedGrantTypes](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientauthorizedgranttypes)
+
+[**Next: REST API Authentication with LDAP**](https://github.com/cuba-platform/restapi/wiki/Application-Properties)
