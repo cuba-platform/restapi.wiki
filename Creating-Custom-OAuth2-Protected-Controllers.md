@@ -24,7 +24,7 @@ public class MyController {
 }
 ```
 
-2. Create a new Spring configuration file with name rest-dispatcher-spring.xml under the root package (com.company.test) of web or portal module. The content of the file must be as follows:
+2. Create a new Spring configuration file with name `rest-dispatcher-spring.xml` under the root package (`com.company.test`) of **web** or **portal** module. The content of the file must be as follows:
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -52,12 +52,14 @@ public class MyController {
 </beans>
 ```
 
-3. Define an additive application property cuba.restSpringContextConfig in the properties file of the module,.e.g. portal-app.properties:
+3. Define an [additive](https://doc.cuba-platform.com/manual-7.0/app_properties.html#additive_app_properties) application property `cuba.restSpringContextConfig` in the properties file of the module,.e.g. `portal-app.properties`:
 
 ```
 cuba.restSpringContextConfig = +com/company/test/rest-dispatcher-spring.xml
 ```
 
-4. The new controller runs in the context of the CubaRestApiServlet. So the URL for controller methods will start with the /rest, i.e. the doSmth() method will be accesed by the URL: http://localhost:8080/app-portal/rest/myapi/dosmth.
+4. The new controller runs in the context of the `CubaRestApiServlet`. So the URL for controller methods will start with the `/rest`, i.e. the doSmth() method will be accesed by the URL: `http://localhost:8080/app-portal/rest/myapi/dosmth`.
 
-**URL of the custom controller MUST NOT start with the /rest/v2.**
+**URL of the custom controller MUST NOT start with the `/rest/v2`.**
+
+[**Next: Security Constraints for Collection Attributes**](https://github.com/cuba-platform/restapi/wiki/Security-Constraints-for-Collection-Attributes)
