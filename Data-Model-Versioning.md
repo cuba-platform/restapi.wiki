@@ -49,10 +49,10 @@ Standard transformers configured in the config file can perform the following tr
 
 JSON transformation works for the following REST API endpoints:
 
-* /entities - getting entities list, getting a single entity, entity create, entity update, entity delete
-* /queries - entities JSON returned by the query will be transformed
-* /services - JSON transformations will be applied both to entities returned by the service method and to entities passed as a service method argument
+* **/entities** - getting entities list, getting a single entity, entity create, entity update, entity delete
+* **/queries** - entities JSON returned by the query will be transformed
+* **/services** - JSON transformations will be applied both to entities returned by the service method and to entities passed as a service method argument
 
 JSON transformations are applied if the request to the REST API contains the `modelVersion` URL parameter with the data model version number.
 
-See the Data Model Versioning Example to understand how to configure data model versioning and use it from the client application.
+See the [Data Model Versioning Example](https://github.com/cuba-platform/restapi/wiki/Data-Model-Versioning-Example) to understand how to configure data model versioning and use it from the client application.
