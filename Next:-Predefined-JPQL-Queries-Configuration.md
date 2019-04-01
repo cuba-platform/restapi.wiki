@@ -1,0 +1,1 @@
+Next: Predefined JPQL Queries Configuration
