@@ -15,3 +15,5 @@
 `cuba.rest.requiresSecurityToken` - indicates that additional system attribute must be sent in JSON. See details in Security Constraints for Collection Attributes.
 
 `cuba.rest.tokenMaskingEnabled` - specifies whether REST API token values should be masked in application logs.
+
+[**Next: Creating Custom OAuth2 Protected Controllers**](https://github.com/cuba-platform/restapi/wiki/Creating-Custom-OAuth2-Protected-Controllers)
