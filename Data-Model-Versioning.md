@@ -2,7 +2,7 @@ REST API can handle data model changes. It is useful when, for example, some ent
 
 For such cases REST API allows you to define transformation rules for entities JSON. If the client application sends the data model version in the request query parameter then the JSON in REST API method response or request body will be transformed according to transformation rules defined for that particular domain model version.
 
-JSON transformation rules must be specified in files registered in cuba.rest.jsonTransformationConfig application property of the **web** or **portal** module (e.g in the `web-app.properties` file):
+JSON transformation rules must be specified in files registered in [cuba.rest.jsonTransformationConfig](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestjsontransformationconfig) application property of the **web** or **portal** module (e.g in the `web-app.properties` file):
 
 ```
 cuba.rest.jsonTransformationConfig = +com/company/myapp/rest-json-transformations.xml
