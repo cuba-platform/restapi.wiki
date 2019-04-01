@@ -32,7 +32,7 @@ The [`rest-queries.xml`](http://schemas.haulmont.com/cuba/7.0/rest-queries.xsd) 
 </queries>
 ```
 
-An example of how to configure and execute a query can be found in the Executing a JPQL Query (GET) and Executing a JPQL Query (POST) chapter.
+An example of how to configure and execute a query can be found in the [Executing a JPQL Query (GET)](https://github.com/cuba-platform/restapi/wiki/Executing-a-JPQL-Query-(GET)) and [Executing a JPQL Query (POST)](https://github.com/cuba-platform/restapi/wiki/Executing-a-JPQL-Query-(POST)) chapter.
 
 The platform also provides the predefined `all` query for getting all instances of a specified entity type. It can be used with `/count` to receive the total number of entity instances, for example:
 
