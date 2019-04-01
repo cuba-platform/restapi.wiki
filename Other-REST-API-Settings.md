@@ -6,7 +6,7 @@
 
 [cuba.rest.client.refreshTokenExpirationTimeSec](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientrefreshtokenexpirationtimesec) - defines a refresh token expiration time for the default client in seconds.
 
-cuba.rest.client.authorizedGrantTypes](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientauthorizedgranttypes) - a list of authorized grant types for the default client. To disable refresh tokens remove the refresh_token item from the property value.
+[cuba.rest.client.authorizedGrantTypes](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientauthorizedgranttypes) - a list of authorized grant types for the default client. To disable refresh tokens remove the refresh_token item from the property value.
 
 [cuba.rest.maxUploadSize](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestmaxuploadsize) - defines a maximum file size that can be uploaded with the REST API.
 
