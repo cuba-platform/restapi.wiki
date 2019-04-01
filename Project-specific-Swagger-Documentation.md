@@ -16,4 +16,27 @@ http://localhost:8080/app/rest/v2/docs/swagger.yaml
 http://localhost:8080/app/rest/v2/docs/swaggerDetailed.yaml
 ```
 
-The documentation can be used to visualize, test or generate a client code for the REST API. See the following tools: Swagger UI, Swagger Inspector, Postman, Swagger Codegen.
+The documentation can be used to visualize, test or generate a client code for the REST API. See the following tools: [Swagger UI](https://swagger.io/tools/swagger-ui/), [Swagger Inspector](https://swagger.io/tools/swagger-inspector/), [Postman](https://www.getpostman.com/), [Swagger Codegen](https://swagger.io/tools/swagger-codegen/).
+
+The generated documentation includes:
+1. CRUD operations, such as:
+* entity CRUD operations:
+
+![swagger crud](https://doc.cuba-platform.com/manual-7.0/img/swagger_crud.png)
+
+* [Getting an Entity Instances List](https://github.com/cuba-platform/restapi/wiki/Getting-an-Entity-Instances-List),
+* filtering entities.
+
+All CRUD parameters and responses have a model available, for example:
+
+![swagger crud model](https://doc.cuba-platform.com/manual-7.0/img/swagger_crud_model.png)
+
+2. Predefined [REST queries](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration):
+
+![swagger query](https://doc.cuba-platform.com/manual-7.0/img/swagger_query.png)
+
+3. Exposed [services](https://github.com/cuba-platform/restapi/wiki/Services-Configuration):
+
+![swagger service](https://doc.cuba-platform.com/manual-7.0/img/swagger_service.png)
+
+[**Next: Using REST API**](https://github.com/cuba-platform/restapi/wiki/Using-REST-API)
