@@ -8,7 +8,7 @@ JSON transformation rules must be specified in files registered in cuba.rest.jso
 cuba.rest.jsonTransformationConfig = +com/company/myapp/rest-json-transformations.xml
 ```
 
-The `rest-json-transformations.xml` file must be placed in the **web** or **portal** module (e.g. in package `com.company.myapp`). Its content is defined by the `rest-json-transformations.xsd` schema. File example:
+The `rest-json-transformations.xml` file must be placed in the **web** or **portal** module (e.g. in package `com.company.myapp`). Its content is defined by the [rest-json-transformations.xsd](http://schemas.haulmont.com/cuba/7.0/rest-json-transformations.xsd) schema. File example:
 
 ```XML
 <?xml version="1.0"?>
