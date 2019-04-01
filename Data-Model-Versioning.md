@@ -56,3 +56,5 @@ JSON transformation works for the following REST API endpoints:
 JSON transformations are applied if the request to the REST API contains the `modelVersion` URL parameter with the data model version number.
 
 See the [Data Model Versioning Example](https://github.com/cuba-platform/restapi/wiki/Data-Model-Versioning-Example) to understand how to configure data model versioning and use it from the client application.
+
+[**Next: CORS Settings**](https://github.com/cuba-platform/restapi/wiki/CORS-Settings)
