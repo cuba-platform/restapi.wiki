@@ -1,4 +1,4 @@
-The list of service methods that are available via the REST API must be configured in the CUBA application in files registered in the [`cuba.rest.servicesConfig`](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.rest.servicesConfig) application property of the **web** or **portal** module (e.g in the `web-app.properties` file):
+The list of service methods that are available via the REST API must be configured in the CUBA application in files registered in the [cuba.rest.servicesConfig](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestservicesconfig) application property of the **web** or **portal** module (e.g in the `web-app.properties` file):
 
 ```
 cuba.rest.servicesConfig = +com/company/myapp/rest-services.xml
