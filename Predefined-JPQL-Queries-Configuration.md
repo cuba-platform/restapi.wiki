@@ -1,4 +1,4 @@
-In the CUBA application, predefined JPQL queries must be specified in files registered in the [cuba.rest.queriesConfig](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.rest.queriesConfig) application property of the **web** or **portal** module (e.g in the `web-app.properties file`):
+In the CUBA application, predefined JPQL queries must be specified in files registered in the [cuba.rest.queriesConfig](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestqueriesconfig) application property of the **web** or **portal** module (e.g in the `web-app.properties file`):
 
 ```
 cuba.rest.queriesConfig = +com/company/myapp/rest-queries.xml
