@@ -12,7 +12,7 @@
 
 `cuba.rest.reuseRefreshToken` - specifies whether a refresh token should be reused.
 
-`cuba.rest.requiresSecurityToken` - indicates that additional system attribute must be sent in JSON. See details in Security Constraints for Collection Attributes.
+`cuba.rest.requiresSecurityToken` - indicates that additional system attribute must be sent in JSON. See details in [Security Constraints for Collection Attributes](https://github.com/cuba-platform/restapi/wiki/Security-Constraints-for-Collection-Attributes).
 
 `cuba.rest.tokenMaskingEnabled` - specifies whether REST API token values should be masked in application logs.
 
