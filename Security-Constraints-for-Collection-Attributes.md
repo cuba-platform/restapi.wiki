@@ -8,7 +8,7 @@ Let’s consider the following situation:
     1. If the constraints were not changed since the entities were loaded, the framework restores the filtered line5 instance in the collection and deletes only `line2`, which is the correct behavior.
     2. If the constraints were changed in a way that `line5` is now available to the client, the framework cannot restore the information about filtered collection elements correctly. As a result, both `line2` and `line5` will be deleted.
 
-If you are concerned with the case described above, you can eliminate possible data loss by sending a special system attribute in the JSON representing your entities. This attribute is called `__securityToken` and automatically included in resulting JSON if the cuba.rest.requiresSecurityToken application property is set to `true`. The responsibility of your REST client is to return this attribute back when saving entities.
+If you are concerned with the case described above, you can eliminate possible data loss by sending a special system attribute in the JSON representing your entities. This attribute is called `__securityToken` and automatically included in resulting JSON if the [cuba.rest.requiresSecurityToken](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestrequiressecuritytoken) application property is set to `true`. The responsibility of your REST client is to return this attribute back when saving entities.
 
 An example of entity JSON including security token:
 
