@@ -151,7 +151,7 @@ The file is loaded using the [Resources](https://doc.cuba-platform.com/manual-7.
 
 The XSD of the file is available at http://schemas.haulmont.com/cuba/7.0/rest-queries.xsd.
 
-Default value: none
+Default value: `none`
 
 Example:
 
