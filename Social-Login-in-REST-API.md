@@ -139,4 +139,4 @@ tryToLoginWithFacebook();
 Another example or running a JavaScript code from CUBA applications you can find in the [JavaScript Usage Example](https://github.com/cuba-platform/restapi/wiki/JavaScript-Usage-Example) section.
 
 
-[**Next: 3.9.11.4. Getting an Entity Instances List**](https://github.com/cuba-platform/restapi/wiki/Getting-an-Entity-Instances-List)
+[**Next: Getting an Entity Instances List**](https://github.com/cuba-platform/restapi/wiki/Getting-an-Entity-Instances-List)
