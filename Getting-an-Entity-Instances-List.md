@@ -100,4 +100,4 @@ The response will be like this:
 
 Please note, that every entity in the response has a `_entityName` attribute with the entity name and an `_instanceName` attribute with the entity [instance name](https://doc.cuba-platform.com/manual-7.0/entity_class_annotations.html#namePattern_annotation).
 
-[**Next: 3.9.11.5. New Entity Instance Creation**](https://github.com/cuba-platform/restapi/wiki/New-Entity-Instance-Creation)
+[**Next: New Entity Instance Creation**](https://github.com/cuba-platform/restapi/wiki/New-Entity-Instance-Creation)
