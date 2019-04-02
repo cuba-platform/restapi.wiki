@@ -1,6 +1,6 @@
-The mechanism of social login can be used in REST API too. The complete sample application is available on GitHub and described in the Social Login section, below are the key points of getting an access token with a Facebook account.
+The mechanism of social login can be used in REST API too. The complete sample application is available on [GitHub](https://github.com/cuba-platform/sample-social-login/) and described in the [Social Login](https://doc.cuba-platform.com/manual-7.0/social_login.html) section, below are the key points of getting an access token with a Facebook account.
 
-1. Create the restapi package under the root package of web module and implement the custom Spring MVC controller in it. This controller should contain two main methods: get() to get a ResponseEntity instance and login() to obtain an OAuth token.
+1. Create the `restapi` package under the root package of **web** module and implement the custom Spring MVC controller in it. This controller should contain two main methods: `get()` to get a `ResponseEntity` instance and `login()` to obtain an OAuth token.
 
 ```Java
 // FacebookAuthenticationController.java
@@ -17,7 +17,7 @@ public ResponseEntity get() {
 }
 ```
 
-Here we check the Facebook code, obtain an access code and issue the access token using OAuthTokenIssuer:
+Here we check the Facebook code, obtain an access code and issue the access token using `OAuthTokenIssuer`:
 
 ```Java
 // FacebookAuthenticationController.java
@@ -41,7 +41,7 @@ public ResponseEntity<OAuth2AccessToken> login(@RequestParam("code") String code
 }
 ```
 
-2. Exclude the restapi package from scanning in web/core modules: the OAuthTokenIssuer bean is available only in REST API context, and scanning for it in the application context will cause an error.
+2. Exclude the restapi package from scanning in **web/core** modules: the OAuthTokenIssuer bean is available only in REST API context, and scanning for it in the application context will cause an error.
 
 ```XML
 <context:component-scan base-package="com.company.demo">
@@ -49,7 +49,7 @@ public ResponseEntity<OAuth2AccessToken> login(@RequestParam("code") String code
 </context:component-scan>
 ```
 
-3. Create the facebook-login-demo.html file in the modules/web/web/VAADIN folder of your project. It will contain the JavaScript code running on HTML page:
+3. Create the `facebook-login-demo.html` file in the `modules/web/web/VAADIN` folder of your project. It will contain the JavaScript code running on HTML page:
 
 ```HTML
 <!-- facebook-login-demo.html -->
@@ -136,4 +136,7 @@ function loadUsers() {
 tryToLoginWithFacebook();
 ```
 
-Another example or running a JavaScript code from CUBA applications you can find in the JavaScript Usage Example section.
+Another example or running a JavaScript code from CUBA applications you can find in the [JavaScript Usage Example](https://github.com/cuba-platform/restapi/wiki/JavaScript-Usage-Example) section.
+
+
+[**Next: 3.9.11.4. Getting an Entity Instances List**](https://github.com/cuba-platform/restapi/wiki/Getting-an-Entity-Instances-List)
