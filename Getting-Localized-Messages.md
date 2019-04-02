@@ -4,7 +4,7 @@ For example, to get a list of localized messages for the `sec$User` entity you h
 
 `http://localhost:8080/app/rest/v2/messages/entities/sec$User`
 
-An OAuth token must be put in the Authorization header with the Bearer type.
+An OAuth token must be put in the `Authorization` header with the `Bearer` type.
 
 You can explicitly specify the desired locale using the **Accept-Language** http header.
 
