@@ -1,4 +1,4 @@
-It is also possible to execute a query with POST HTTP request. POST request can be used when you need to pass a collection as query parameter value. In this case, the type of the query parameter in REST queries configuration file must end with square brackets: java.lang.String[], java.util.UUID[], etc.
+It is also possible to execute a query with POST HTTP request. POST request can be used when you need to pass a collection as query parameter value. In this case, the type of the query parameter in REST queries configuration file must end with square brackets: `java.lang.String[]`, `java.util.UUID[]`, etc.
 
 ```XML
 <?xml version="1.0"?>
@@ -25,3 +25,5 @@ Query parameters values must be passed in the request body as JSON map:
 The POST request URL:
 
 `http://localhost:8080/app/rest/v2/queries/sales$Order/ordersByIds?returnCount=true`
+
+[**Next: Service Method Invocation (GET)**](https://github.com/cuba-platform/restapi/wiki/Service-Method-Invocation-(GET))
