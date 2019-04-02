@@ -1,4 +1,4 @@
-In order to upload a file, you should get an access token which will be used in the subsequent requests.
+In order to upload a file, you should get an [access token](https://github.com/cuba-platform/restapi/wiki/Getting-an-OAuth-Token) which will be used in the subsequent requests.
 
 Suppose we have the following form for the file input:
 
@@ -15,7 +15,7 @@ Suppose we have the following form for the file input:
 <img id="uploadedFile" src="" style="display: none"/>
 ```
 
-We will use jQuery for the upload and get a JSON with data which is the newly created FileDescriptor instance. We can access the uploaded file by its FileDescriptor id with the access token as a parameter:
+We will use jQuery for the upload and get a JSON with [data](http://files.cuba-platform.com/swagger/7.0/#!/Files/post_files) which is the newly created `FileDescriptor` instance. We can access the uploaded file by its `FileDescriptor` id with the access token as a parameter:
 
 ```JavaScript
 $('#fileForm').submit(function (e) {
@@ -44,3 +44,5 @@ $('#fileForm').submit(function (e) {
     });
 });
 ```
+
+[**Next: JavaScript Usage Example**](https://github.com/cuba-platform/restapi/wiki/JavaScript-Usage-Example)
