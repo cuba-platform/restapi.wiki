@@ -9,6 +9,7 @@
 * [Security Constraints for Collection Attributes](https://github.com/cuba-platform/restapi/wiki/Security-Constraints-for-Collection-Attributes)
 * [Persistent Token Store](https://github.com/cuba-platform/restapi/wiki/Persistent-Token-Store)
 * [Project-specific Swagger Documentation](https://github.com/cuba-platform/restapi/wiki/Project-specific-Swagger-Documentation)
+* [Application Properties](https://github.com/cuba-platform/restapi/wiki/Application-Properties)
 * [Using REST API](https://github.com/cuba-platform/restapi/wiki/Using-REST-API)
     * [Getting an OAuth Token](https://github.com/cuba-platform/restapi/wiki/Getting-an-OAuth-Token)
     * [REST API Authentication with LDAP](https://github.com/cuba-platform/restapi/wiki/REST-API-Authentication-with-LDAP)
@@ -27,4 +28,3 @@
     * [Getting Localized Messages](https://github.com/cuba-platform/restapi/wiki/Getting-Localized-Messages)
     * [Data Model Versioning Example](https://github.com/cuba-platform/restapi/wiki/Data-Model-Versioning-Example)
     * [Using Entities Search Filter](https://github.com/cuba-platform/restapi/wiki/Using-Entities-Search-Filter)
-* [Application Properties](https://github.com/cuba-platform/restapi/wiki/Application-Properties)
