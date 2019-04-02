@@ -1,8 +1,8 @@
-New sales$Order entity instance can be created with the POST request on the address:
+New `sales$Order` entity instance can be created with the **POST** request on the address:
 
 http://localhost:8080/app/rest/v2/entities/sales$Order
 
-An OAuth token must be put in the Authorization header with the Bearer type.
+An OAuth token must be put in the `Authorization` header with the `Bearer` type.
 
 The request body must contain a JSON object that describes a new entity instance, e.g.:
 
@@ -29,7 +29,7 @@ The request body must contain a JSON object that describes a new entity instance
 }
 ```
 
-Below is an example of cURL POST request that creates a new Order instance:
+Below is an example of [cURL](https://curl.haxx.se/) POST request that creates a new Order instance:
 
 ```
 curl -H "Authorization: Bearer d335902c-9cb4-455e-bf92-24ca1d66d72f" -H "Content-Type: application/json" -X POST -d "{\"date\": \"2018-10-12 15:47:28\", \"amount\":  9.90, \"customer\": {\"id\": \"383ebce2-b295-7378-36a1-bcf93693821f\"}}" http://localhost:8080/app/rest/v2/entities/sales$Order
@@ -81,9 +81,9 @@ public class Order extends StandardEntity {
 }
 ```
 
-The items collection property is annotated with the @Composition. REST API methods for entity creation and update will create a new entity instances for all members of such collections. In our case, two instances of OrderItem entity will be created with the Order entity.
+The items collection property is annotated with the [@Composition](https://doc.cuba-platform.com/manual-7.0/entity_attr_annotations.html#composition_annotation). REST API methods for entity creation and update will create a new entity instances for all members of such collections. In our case, two instances of `OrderItem` entity will be created with the `Order` entity.
 
-The customer reference doesn’t have a @Composition annotation, that’s why the REST API will try to find a client with the given id and set it to the customer field. If the client is not found then an order won’t be created and the method will return an error.
+The customer reference doesn’t have a `@Composition` annotation, that’s why the REST API will try to find a client with the given id and set it to the `customer` field. If the client is not found then an order won’t be created and the method will return an error.
 
 In case of successful method execution a full object graph of the created entity is returned:
 
@@ -140,3 +140,5 @@ In case of successful method execution a full object graph of the created entity
   }
 }
 ```
+
+[**Next: Existing Entity Instance Update**](https://github.com/cuba-platform/restapi/wiki/Existing-Entity-Instance-Update)
