@@ -1,15 +1,15 @@
-Let’s suppose that the system has a sales$Order entity and we need to get a list of this entity instances. Besides, we need to get not all the records, but only 50 records, starting with the 100th one. A response must contain not only simple properties of the sales$Order entity but also an information about the order customer (a reference field named customer). Orders must be sorted by date.
+Let’s suppose that the system has a `sales$Order` entity and we need to get a list of this entity instances. Besides, we need to get not all the records, but only 50 records, starting with the 100th one. A response must contain not only simple properties of the `sales$Order` entity but also an information about the order customer (a reference field named `customer`). Orders must be sorted by date.
 
-A base URL for getting all instances of the sales$Order entity is as follows:
+A base URL for getting all instances of the `sales$Order` entity is as follows:
 
 http://localhost:8080/app/rest/v2/entities/sales$Order
 
 To implement all the conditions described above the following request parameters must be specified:
 
-* view - a view, that will be used for loading entities. In our case the order-edit-view contains a customer reference.
-* limit - a number of instances to be returned.
-* offset - a position of the first extracted record.
-* sort - an entity attribute name that will be used for sorting.
+* **view** - a [view](https://doc.cuba-platform.com/manual-7.0/views.html), that will be used for loading entities. In our case the `order-edit-view` contains a customer reference.
+* **limit** - a number of instances to be returned.
+* **offset** - a position of the first extracted record.
+* **sort** - an entity attribute name that will be used for sorting.
 
 An OAuth token must be put in the Authorization header with the Bearer type:
 
@@ -17,7 +17,7 @@ An OAuth token must be put in the Authorization header with the Bearer type:
 Authorization: Bearer 29bc6b45-83cd-4050-8c7a-2a8a60adf251
 ```
 
-As a result, we get the following GET request URL:
+As a result, we get the following **GET** request URL:
 
 ```
 http://localhost:8080/app/rest/v2/entities/sales$Order?view=order-edit-view&limit=50&offset=100&sort=date
@@ -98,4 +98,4 @@ The response will be like this:
 ]
 ```
 
-Please note, that every entity in the response has a _entityName attribute with the entity name and an _instanceName attribute with the entity instance name.
+Please note, that every entity in the response has a `_entityName` attribute with the entity name and an `_instanceName` attribute with the entity [instance name](https://doc.cuba-platform.com/manual-7.0/entity_class_annotations.html#namePattern_annotation).
