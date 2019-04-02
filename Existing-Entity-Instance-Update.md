@@ -1,10 +1,10 @@
-An existing sales$Order entity instance can be updated with the PUT request on the address:
+An existing `sales$Order` entity instance can be updated with the **PUT** request on the address:
 
 http://localhost:8080/app/rest/v2/entities/sales$Order/5d7ff8e3-7828-ba94-d6ba-155c5c4f2a50
 
 The last part of the query here is the entity identifier.
 
-An OAuth token must be put in the Authorization header with the Bearer type.
+An OAuth token must be put in the `Authorization` header with the `Bearer` type.
 
 The request body must contain a JSON object containing only fields we want to update, e.g.:
 
@@ -44,3 +44,5 @@ The response body will contain a modified entity:
   }
 }
 ```
+
+[**Next: Executing a JPQL Query (GET)**](https://github.com/cuba-platform/restapi/wiki/Executing-a-JPQL-Query-(GET))
