@@ -51,7 +51,7 @@ cuba.rest.servicesConfig = +com/company/sales/rest-services.xml
 </services>
 ```
 
-To invoke the service method the following GET request must be executed:
+To invoke the service method the following **GET** request must be executed:
 
 `http://localhost:8080/app/rest/v2/services/sales_OrderService/calculatePrice?orderNumber=00001`
 
