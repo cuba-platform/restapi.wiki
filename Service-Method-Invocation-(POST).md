@@ -4,7 +4,7 @@ REST API allows execution not only of methods that have arguments of simple data
 * entities collections
 * serializable POJOs
 
-Suppose we added a new method to the OrderService created in the previous section:
+Suppose we added a new method to the `OrderService` created in the previous section:
 
 ```Java
 @Override
@@ -16,7 +16,7 @@ public OrderValidationResult validateOrder(Order order, Date validationDate){
 }
 ```
 
-OrderValidationResult class looks as follows:
+`OrderValidationResult` class looks as follows:
 
 ```Java
 package com.company.sales.service;
@@ -49,7 +49,7 @@ public class OrderValidationResult implements Serializable {
 
 The new method has an Order entity in the arguments list and returns a POJO.
 
-Before the invocation with the REST API the method must be allowed, so we add a record to the rest-services.xml configuration file (it was described in the Service Method Invocation (GET)).
+Before the invocation with the REST API the method must be allowed, so we add a record to the `rest-services.xml` configuration file (it was described in the [Service Method Invocation (GET)](https://github.com/cuba-platform/restapi/wiki/Service-Method-Invocation-(GET))).
 
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
@@ -66,7 +66,7 @@ Before the invocation with the REST API the method must be allowed, so we add a 
 </services>
 ```
 
-The validateOrder service method may be called with the POST request on the address:
+The `validateOrder` service method may be called with the **POST** request on the address:
 
 `http://localhost:8080/app/rest/v2/services/sales_OrderService/validateOrder`
 
@@ -82,7 +82,7 @@ In case of the POST request parameters are passed in the request body. The reque
 }
 ```
 
-An OAuth token must be put in the Authorization header with the Bearer type.
+An OAuth token must be put in the `Authorization` header with the Bearer type.
 
 The REST API method returns a serialized POJO:
 
@@ -92,3 +92,5 @@ The REST API method returns a serialized POJO:
   "errorMessage": "Validation of order 00050 failed. validationDate parameter is: 2016-10-01"
 }
 ```
+
+[**Next: Files Downloading**](https://github.com/cuba-platform/restapi/wiki/Files-Downloading)
