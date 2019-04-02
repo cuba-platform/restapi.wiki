@@ -4,7 +4,7 @@ LDAP Authentication for REST can be enabled using the following properties:
 * `cuba.rest.ldap.urls` – LDAP server URL.
 * `cuba.rest.ldap.base` – base DN for user search.
 * `cuba.rest.ldap.user` – the distinguished name of a system user which has the right to read the information from the directory.
-* `cuba.rest.ldap.password` – the password for the system user defined in the cuba.web.ldap.user property.
+* `cuba.rest.ldap.password` – the password for the system user defined in the [cuba.web.ldap.user](https://doc.cuba-platform.com/manual-7.0/app_properties_reference.html#cuba.web.ldap.enabled) property.
 * `cuba.rest.ldap.userLoginField` - the name of an LDAP user attribute that is used for matching the login name. sAMAccountName by default (suitable for Active Directory).
 
 Example of [local.app.properties](https://doc.cuba-platform.com/manual-7.0/app_properties_files.html) file:
@@ -21,7 +21,7 @@ You can obtain OAuth token using the following end-point:
 
 `http://localhost:8080/app/rest/v2/ldap/token`
 
-An access to this endpoint is protected with the basic authentication. REST API client identifier and password are used for basic authentication. Please note that these are not the application user login and password. REST API client id and password are defined in the application properties cuba.rest.client.id and cuba.rest.client.secret (the default values are `client` and `secret`). You must pass the client id and secret, separated by a single colon (":") character, within a base64 encoded string in the Authorization header.
+An access to this endpoint is protected with the basic authentication. REST API client identifier and password are used for basic authentication. Please note that these are not the application user login and password. REST API client id and password are defined in the application properties [cuba.rest.client.id](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientid) and [cuba.rest.client.secret](https://github.com/cuba-platform/restapi/wiki/Application-Properties#cubarestclientsecret) (the default values are `client` and `secret`). You must pass the client id and secret, separated by a single colon (":") character, within a base64 encoded string in the Authorization header.
 
 Request parameters are the same as for standard authentication:
 
