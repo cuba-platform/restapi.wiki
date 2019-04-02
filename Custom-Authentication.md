@@ -1,17 +1,17 @@
 Authentication mechanisms can provide access tokens by key, link, LDAP login and password, etc. REST API uses its own authentication mechanism that cannot be modified. In order to use custom authentication process, you need to create a REST controller and use its URL.
 
-Let’s consider the custom authentication mechanism that enables getting an OAuth token by a promo code. In the following example we will use a sample application that contains the Coupon entity with code attribute. We will send this attribute’s value as an authentication parameter in GET request.
+Let’s consider the custom authentication mechanism that enables getting an OAuth token by a promo code. In the following example we will use a sample application that contains the `Coupon` entity with `code` attribute. We will send this attribute’s value as an authentication parameter in GET request.
 
-1. Create a Coupon entity with the code attribute:
+1. Create a `Coupon` entity with the code attribute:
 
 ```Java
 @Column(name = "CODE", unique = true, length = 4)
 protected String code;
 ```
 
-2. Create a user with promo-user login on behalf of which the authentication will be performed.
+2. Create a [user](https://doc.cuba-platform.com/manual-7.0/users.html) with **promo-user** login on behalf of which the authentication will be performed.
 
-3. Create a new Spring configuration file with name rest-dispatcher-spring.xml under the root package (com.company.demo) of web module. The content of the file must be as follows:
+3. Create a new Spring configuration file with name `rest-dispatcher-spring.xml` under the root package (com.company.demo) of **web** module. The content of the file must be as follows:
 
 ```XML
 <beans xmlns="http://www.springframework.org/schema/beans"
@@ -24,13 +24,13 @@ protected String code;
 </beans>
 ```
 
-4. Include the file into the cuba.restSpringContextConfig application property in the modules/web/src/web-app.properties file:
+4. Include the file into the `cuba.restSpringContextConfig` application property in the `modules/web/src/web-app.properties` file:
 
 ```Properties
 cuba.restSpringContextConfig = +com/company/demo/rest-dispatcher-spring.xml
 ```
 
-5. Create the rest package under the root package of web module and implement the custom Spring MVC controller in it. Use the OAuthTokenIssuer bean to generate and issue the REST API token for a user after the custom authentication:
+5. Create the rest package under the root package of **web** module and implement the custom Spring MVC controller in it. Use the `OAuthTokenIssuer` bean to generate and issue the REST API token for a user after the custom authentication:
 
 ```JAVA
 @RestController
@@ -109,7 +109,7 @@ public class AuthCodeController {
 }
 ```
 
-6. Exclude the rest package from scanning in web/core modules: the OAuthTokenIssuer bean is available only in REST API context, and scanning for it in the application context will cause an error.
+6. Exclude the `rest` package from scanning in **web/core** modules: the `OAuthTokenIssuer` bean is available only in REST API context, and scanning for it in the application context will cause an error.
 
 ```XML
 <context:component-scan base-package="com.company.demo">
@@ -132,3 +132,5 @@ The result will be:
 ```
 
 The obtained access token should then be passed to REST API, as described in the documentation.
+
+[**Next: Social Login in REST API**](https://github.com/cuba-platform/restapi/wiki/Social-Login-in-REST-API)
