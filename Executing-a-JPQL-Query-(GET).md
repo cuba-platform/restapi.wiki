@@ -1,10 +1,10 @@
-Before the execution with the REST API a query must be described in the configuration file. The rest-queries.xml file must be created in the main package of the web module (e.g. com.company.sales). Then the file must be defined in the application properties file of the web module (web-app.properties).
+Before the execution with the REST API a query must be described in the [configuration file](https://github.com/cuba-platform/restapi/wiki/Predefined-JPQL-Queries-Configuration). The `rest-queries.xml` file must be created in the main package of the web module (e.g. `com.company.sales`). Then the file must be defined in the application properties file of the **web** module (web-app.properties).
 
 ```Properties
 cuba.rest.queriesConfig = +com/company/sales/rest-queries.xml
 ```
 
-rest-queries.xml contents:
+`rest-queries.xml` contents:
 
 ```XML
 <?xml version="1.0"?>
@@ -19,17 +19,17 @@ rest-queries.xml contents:
 </queries>
 ```
 
-To execute a JPQL query the following GET request must be executed:
+To execute a JPQL query the following **GET** request must be executed:
 
 `http://localhost:8080/app/rest/v2/queries/sales$Order/ordersAfterDate?startDate=2016-11-01&endDate=2017-11-01`
 
 The request URL parts:
 
-* sales$Order - extracted entity name.
-* ordersAfterDate - a query name from the configuration file.
-* startDate and endDate - request parameters with the values.
+* `sales$Order` - extracted entity name.
+* `ordersAfterDate` - a query name from the configuration file.
+* `startDate` and endDate - request parameters with the values.
 
-An OAuth token must be put in the Authorization header with the Bearer type.
+An OAuth token must be put in the `Authorization` header with the `Bearer` type.
 
 The method returns a JSON array of extracted entity instances:
 
@@ -69,4 +69,6 @@ The method returns a JSON array of extracted entity instances:
 ]
 ```
 
-A full list of possible request parameters is available in the Swagger documentation.
+A full list of possible request parameters is available in the [Swagger documentation](http://files.cuba-platform.com/swagger/7.0/).
+
+[**Next: Executing a JPQL Query (POST)**](https://github.com/cuba-platform/restapi/wiki/Executing-a-JPQL-Query-(POST))
